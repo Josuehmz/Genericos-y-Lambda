@@ -1,0 +1,12 @@
+# Datos de la Tabla 3: Ejemplo detallado de cálculo
+# Valores esperados: Media = 638.9, Desviación Estándar = 625.63
+186
+699
+132
+272
+291
+331
+199
+1890
+788
+1601

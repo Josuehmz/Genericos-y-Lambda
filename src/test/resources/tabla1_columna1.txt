@@ -1,0 +1,12 @@
+# Datos de la Tabla 1 - Columna 1: Estimate Proxy Size
+# Valores esperados: Media = 550.6, Desviación Estándar = 572.03
+160
+591
+114
+229
+230
+270
+128
+1657
+624
+1503
